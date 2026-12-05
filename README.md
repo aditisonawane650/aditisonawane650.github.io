@@ -74,7 +74,7 @@ The site is configured for static hosting directly via GitHub Pages:
 
 ## 📬 Contact
 
-- **Email**: [aditisonawane650@gmail.com](mailto:aditisonawane650@gmail.com)
+- **Email**: [aditi.sonawane111@gmail.com](mailto:aditi.sonawane111@gmail.com)
 - **LinkedIn**: [linkedin.com/in/aditi-sonawane-b7b785185](https://www.linkedin.com/in/aditi-sonawane-b7b785185)
 - **GitHub**: [github.com/aditisonawane650](https://github.com/aditisonawane650)
 
